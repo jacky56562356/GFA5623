@@ -137,7 +137,7 @@ const Safeguarding: React.FC = () => {
                <p className="text-gfa-slate font-light leading-relaxed mb-3 max-w-2xl">
                  {"If you have witnessed or experienced any violation of our youth protection standards, please contact us immediately. All reports are strictly confidential."}
                </p>
-               <a href="mailto:jacky@gfafilm.org" className="inline-flex items-center gap-2 bg-red-600 text-white px-8 py-4 rounded-xl font-bold uppercase tracking-widest text-sm hover:bg-red-700 transition-colors">
+               <a href="mailto:office@gfafilm.org" className="inline-flex items-center gap-2 bg-red-600 text-white px-8 py-4 rounded-xl font-bold uppercase tracking-widest text-sm hover:bg-red-700 transition-colors">
                   <AlertCircle className="w-5 h-5" />
                   {"Submit Confidential Report"}
                </a>

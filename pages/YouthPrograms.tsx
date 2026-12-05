@@ -99,7 +99,7 @@ const YouthPrograms: React.FC = () => {
       // Email notification to GFA (same formsubmit channel as the Contact page).
       // Notification only: any failure here must never affect the registration itself.
       try {
-        await fetch('https://formsubmit.co/ajax/jacky@gfafilm.org', {
+        await fetch('https://formsubmit.co/ajax/office@gfafilm.org', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify({

@@ -54,7 +54,7 @@ const Footer: React.FC = () => {
           <div className="space-y-4 text-sm text-gray-300 font-light">
             <p className="flex flex-col gap-1">
               <span className="text-gfa-gold text-xs font-bold uppercase tracking-wider"> Email </span>
-              <a href="mailto:jacky@gfafilm.org" className="hover:text-white transition-colors"> jacky@gfafilm.org </a>
+              <a href="mailto:office@gfafilm.org" className="hover:text-white transition-colors"> office@gfafilm.org </a>
             </p>
             <p className="flex flex-col gap-1">
               <span className="text-gfa-gold text-xs font-bold uppercase tracking-wider"> Phone </span>

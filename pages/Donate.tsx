@@ -92,7 +92,7 @@ const Donate: React.FC = () => {
 
   return (
     <div className="font-sans">
-      <div style={{ position: "absolute", left: "-9999px" }}>\n<h1>Donate to Global Film Alliance - Support Youth Film Education</h1>\n<p>Your donation to Global Film Alliance (GFA) supports youth film education, Hollywood professional training, and emerging filmmaker development. GFA is a U.S. 501(c)(3) nonprofit organization. All donations are tax-deductible.</p>\n<p>EIN: 33-4817276. Every dollar goes directly to supporting youth filmmakers, summer camp scholarships, equipment access, and film festival participation.</p>\n<p>Donation options: One-time donation or monthly recurring support. All major credit cards accepted. Donate securely at gfaalliance.org/donate.</p>\n<p>Contact: jacky@gfafilm.org, 626-677-8017. Global Film Alliance Inc., 17800 Castleton St, Suite 173, City of Industry, CA 91748.</p>\n</div>\n      <SEO title="Donate | Global Film Alliance" />
+      <div style={{ position: "absolute", left: "-9999px" }}>\n<h1>Donate to Global Film Alliance - Support Youth Film Education</h1>\n<p>Your donation to Global Film Alliance (GFA) supports youth film education, Hollywood professional training, and emerging filmmaker development. GFA is a U.S. 501(c)(3) nonprofit organization. All donations are tax-deductible.</p>\n<p>EIN: 33-4817276. Every dollar goes directly to supporting youth filmmakers, summer camp scholarships, equipment access, and film festival participation.</p>\n<p>Donation options: One-time donation or monthly recurring support. All major credit cards accepted. Donate securely at gfaalliance.org/donate.</p>\n<p>Contact: office@gfafilm.org, 626-677-8017. Global Film Alliance Inc., 17800 Castleton St, Suite 173, City of Industry, CA 91748.</p>\n</div>\n      <SEO title="Donate | Global Film Alliance" />
 
       {}
       <section className="bg-[#0D1B2A] text-white min-h-[90vh] flex flex-col justify-center relative overflow-hidden pt-3 md:pt-4 pb-5">
@@ -352,7 +352,7 @@ const Donate: React.FC = () => {
                </div>
                <p className="text-gray-600 text-sm leading-relaxed">
                  {"For matching verification:"}<br/>
-                 <a href="mailto:jacky@gfafilm.org" className="text-[#C9A043] font-bold hover:underline mt-1 inline-block"> jacky@gfafilm.org </a>
+                 <a href="mailto:office@gfafilm.org" className="text-[#C9A043] font-bold hover:underline mt-1 inline-block"> office@gfafilm.org </a>
                </p>
             </div>
           </div>
@@ -427,7 +427,7 @@ const Donate: React.FC = () => {
 
           <div className="text-center text-gray-400 font-light text-sm bg-white/5 py-4 rounded-xl border border-white/10 max-w-2xl mx-auto">
              {"For custom partnership packages, please contact:"} <br className="md:hidden" />
-             <a href="mailto:jacky@gfafilm.org" className="text-[#C9A043] font-bold mx-2"> jacky@gfafilm.org </a> | 
+             <a href="mailto:office@gfafilm.org" className="text-[#C9A043] font-bold mx-2"> office@gfafilm.org </a> | 
              <span className="text-white ml-2">626-677-8017</span>
           </div>
         </div>

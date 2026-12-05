@@ -431,7 +431,7 @@ const GearApplication: React.FC = () => {
                   <div className="md:col-span-2">
                     <p className="text-xs text-gfa-slate font-light">
                       {"If you are submitting a feature length script and shooting plan, please also email it to "} 
-                      <a href="mailto:jacky@gfafilm.org" className="text-[#C9A84C] hover:underline font-bold"> jacky@gfafilm.org </a>
+                      <a href="mailto:office@gfafilm.org" className="text-[#C9A84C] hover:underline font-bold"> office@gfafilm.org </a>
                     </p>
                   </div>
                   <div className="md:col-span-2">

@@ -70,7 +70,7 @@ const PrivacyPolicy: React.FC = () => {
                 <p>If you have questions or comments about this Privacy Policy, please contact us at:</p>
                 <p> Global Film Alliance, Inc. <br/>
                   17800 Castleton St, Suite 173<br/>
-                  City of Industry, CA 91748<br/> Email: jacky@gfafilm.org <br/>
+                  City of Industry, CA 91748<br/> Email: office@gfafilm.org <br/>
                   Phone: 626-677-8017
                 </p>
 </>

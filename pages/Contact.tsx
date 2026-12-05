@@ -90,7 +90,7 @@ const Contact: React.FC = () => {
               {(form.header || "Contact Form: {type}").replace('{type}', types.find(it => it.id === formType)?.label || '')}
             </h3>
             
-            <form action="https://formsubmit.co/jacky@gfafilm.org" method="POST" className="space-y-5 relative z-10">
+            <form action="https://formsubmit.co/office@gfafilm.org" method="POST" className="space-y-5 relative z-10">
               {/* Optional: Add hidden fields for formsubmit.co configuration */}
               <input type="hidden" name="_subject" value="New Contact Form Request from GFA Website!" />
               <input type="hidden" name="_next" value="https://gfaalliance.org/contact-thank-you" />

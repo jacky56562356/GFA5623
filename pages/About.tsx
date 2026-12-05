@@ -292,7 +292,7 @@ const About: React.FC = () => {
                </div>
                <div className="hidden md:block w-px h-12 bg-white/20"></div>
                <div>
-                 <span className="block font-bold text-[#C9A84C] text-sm uppercase tracking-widest mb-1">{"Email"}</span> jacky@gfafilm.org </div>
+                 <span className="block font-bold text-[#C9A84C] text-sm uppercase tracking-widest mb-1">{"Email"}</span> office@gfafilm.org </div>
                <div className="hidden md:block w-px h-12 bg-white/20"></div>
                <div>
                  <span className="block font-bold text-[#C9A84C] text-sm uppercase tracking-widest mb-1">{"Phone"}</span>
