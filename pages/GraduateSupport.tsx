@@ -32,7 +32,7 @@ const GraduateSupport = () => {
       {/* Global Background Image */}
       <div className="fixed inset-0 z-0 opacity-[0.03] pointer-events-none">
         <img fetchPriority="high" 
-          src="/images/ext/photo-1485846234645-a62644f84728-3.jpg" 
+          src="/images/ext/photo-1485846234645-a62644f84728-3-web.jpg" 
           alt="Film Background" 
           className="w-full h-full object-cover"
          width="1200" height="800"   />
@@ -42,7 +42,7 @@ const GraduateSupport = () => {
       <div className="relative bg-gfa-inkBlack py-4 mb-3 shadow-2xl overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20 grayscale">
           <img loading="lazy" 
-            src="/images/ext/photo-1517604931442-7e0c8ed2963c-2.jpg" 
+            src="/images/ext/photo-1517604931442-7e0c8ed2963c-2-web.jpg" 
             alt="Header Background" 
             className="w-full h-full object-cover"
            width="1200" height="800"   />
@@ -84,9 +84,9 @@ const GraduateSupport = () => {
                 <div className="absolute inset-0 z-0">
                   <img loading="lazy" 
                     src={
-                      index === 0 ? "/images/ext/photo-1522071820081-009f0129c71c.jpg" :
-                      index === 1 ? "/images/ext/photo-1554224155-6726b3ff858f.jpg" :
-                      "/images/ext/photo-1511632765486-a01980e01a18.jpg"
+                      index === 0 ? "/images/ext/photo-1522071820081-009f0129c71c-web.jpg" :
+                      index === 1 ? "/images/ext/photo-1554224155-6726b3ff858f-web.jpg" :
+                      "/images/ext/photo-1511632765486-a01980e01a18-web.jpg"
                     }
                     alt={pillar.title}
                     className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700"

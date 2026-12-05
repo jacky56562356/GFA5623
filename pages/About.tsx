@@ -20,7 +20,7 @@ const About: React.FC = () => {
       <section className="relative h-[45vh] min-h-[400px] flex items-center justify-center overflow-hidden bg-gfa-inkBlack mt-[90px] md:mt-[100px]">
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/ext/photo-1522071820081-009f0129c71c-2.jpg" 
+            src="/images/ext/photo-1522071820081-009f0129c71c-2-web.jpg" 
             alt="Diverse team of young filmmakers" 
             className="w-full h-full object-cover opacity-50 mix-blend-luminosity" 
            width="1200" height="800"   />
@@ -54,7 +54,7 @@ const About: React.FC = () => {
               </p>
             </div>
             <div className="rounded-2xl overflow-hidden shadow-xl border border-gray-100 h-80">
-               <img loading="lazy" src="/images/ext/photo-1600880292203-757bb62b4baf.jpg" alt="Film Team Working" className="w-full h-full object-cover"  width="1200" height="800"   />
+               <img loading="lazy" src="/images/ext/photo-1600880292203-757bb62b4baf-web.jpg" alt="Film Team Working" className="w-full h-full object-cover"  width="1200" height="800"   />
             </div>
           </div>
 
@@ -146,7 +146,7 @@ const About: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
              <div className="bg-[#F5F2EE] rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                <div className="h-56 overflow-hidden relative">
-                 <img loading="lazy" src="/images/ext/Gemini-Generated-Image-v3wfmxv3wfmxv3wf.png" alt="Filmmaker Action" className="w-full h-full object-cover"  width="1200" height="800"   />
+                 <img loading="lazy" src="/images/ext/Gemini-Generated-Image-v3wfmxv3wfmxv3wf-web.jpg" alt="Filmmaker Action" className="w-full h-full object-cover"  width="1200" height="800"   />
                </div>
                <div className="p-8">
                  <div className="text-xs font-bold text-[#C9A84C] uppercase tracking-widest mb-3">{"Career Support"}</div>
@@ -159,7 +159,7 @@ const About: React.FC = () => {
 
              <div className="bg-[#F5F2EE] rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                <div className="h-56 overflow-hidden relative">
-                 <img loading="lazy" src="/images/ext/Gemini-Generated-Image-98n2ne98n2ne98n2.png" alt="Summer Camp" className="w-full h-full object-cover"  width="1200" height="800"   />
+                 <img loading="lazy" src="/images/ext/Gemini-Generated-Image-98n2ne98n2ne98n2-web.jpg" alt="Summer Camp" className="w-full h-full object-cover"  width="1200" height="800"   />
                </div>
                <div className="p-8">
                  <div className="text-xs font-bold text-[#C9A84C] uppercase tracking-widest mb-3">{"Youth Camp"}</div>
@@ -172,7 +172,7 @@ const About: React.FC = () => {
 
              <div className="bg-[#F5F2EE] rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                <div className="h-56 overflow-hidden relative flex justify-center p-4">
-                 <img loading="lazy" src="/images/ext/Chat-GPT-Image-2026-3-8-11-02-27.png" alt="Awards Night" className="h-full object-contain drop-shadow-xl"  width="1200" height="800"   />
+                 <img loading="lazy" src="/images/ext/Chat-GPT-Image-2026-3-8-11-02-27-web.jpg" alt="Awards Night" className="h-full object-contain drop-shadow-xl"  width="1200" height="800"   />
                </div>
                <div className="p-8">
                  <div className="text-xs font-bold text-[#C9A84C] uppercase tracking-widest mb-3">{"Golden Feather"}</div>
@@ -199,7 +199,7 @@ const About: React.FC = () => {
               <div className="bg-white p-6 md:p-8 rounded-3xl border border-gray-100 flex flex-col md:flex-row gap-6 hover:shadow-lg transition-shadow group">
                  <div className="md:w-1/3 shrink-0">
                     <div className="h-56 md:h-full bg-gray-200 rounded-2xl overflow-hidden relative">
-                       <img loading="lazy" src="/images/ext/photo-1478720568477-152d9b164e26.jpg" alt="News Image 1" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"  width="1200" height="800"   />
+                       <img loading="lazy" src="/images/ext/photo-1478720568477-152d9b164e26-web.jpg" alt="News Image 1" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"  width="1200" height="800"   />
                     </div>
                  </div>
                  <div className="md:w-2/3 flex flex-col justify-center">
@@ -220,7 +220,7 @@ const About: React.FC = () => {
               <div className="bg-white p-6 md:p-8 rounded-3xl border border-gray-100 flex flex-col md:flex-row gap-6 hover:shadow-lg transition-shadow group">
                  <div className="md:w-1/3 shrink-0">
                     <div className="h-56 md:h-full bg-gray-200 rounded-2xl overflow-hidden relative">
-                       <img loading="lazy" src="/images/ext/photo-1485846234645-a62644f84728-2.jpg" alt="News Image 2" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"  width="1200" height="800"   />
+                       <img loading="lazy" src="/images/ext/photo-1485846234645-a62644f84728-2-web.jpg" alt="News Image 2" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"  width="1200" height="800"   />
                     </div>
                  </div>
                  <div className="md:w-2/3 flex flex-col justify-center">

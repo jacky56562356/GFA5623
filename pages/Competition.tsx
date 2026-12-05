@@ -121,7 +121,7 @@ const Competition: React.FC = () => {
         <div className="relative w-full max-w-7xl mx-auto px-4 md:px-8">
           <img 
             fetchPriority="high" 
-            src="/images/ext/24480b00-65a2-4468-8dc6-50aae205d0fa.png" 
+            src="/images/ext/24480b00-65a2-4468-8dc6-50aae205d0fa-web.jpg" 
             alt="Hollywood style stage" 
             className="w-full h-auto object-contain" 
             width="1200" 

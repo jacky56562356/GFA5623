@@ -182,7 +182,7 @@ const YouthPrograms: React.FC = () => {
         <div className="absolute inset-0 z-0">
           <img 
             fetchPriority="high" 
-            src="/images/ext/filmmaking-in-classroom.jpg" 
+            src="/images/ext/filmmaking-in-classroom-web.jpg" 
             alt="Youth Filmmaking" 
             className="w-full h-full object-cover opacity-35 mix-blend-luminosity grayscale" 
             width="1200" height="800" 
@@ -584,7 +584,7 @@ const YouthPrograms: React.FC = () => {
 
               {/* Scholarship Banner */}
               <div className="bg-gfa-inkBlack text-white rounded-3xl p-8 md:p-10 text-center relative overflow-hidden shadow-md">
-                <div className="absolute inset-0 opacity-15 bg-[url('/images/ext/photo-1511632765486-a01980e01a18.jpg')] bg-cover bg-center grayscale"></div>
+                <div className="absolute inset-0 opacity-15 bg-[url('/images/ext/photo-1511632765486-a01980e01a18-web.jpg')] bg-cover bg-center grayscale"></div>
                 <div className="relative z-10 max-w-3xl mx-auto space-y-4">
                   <h4 className="text-xl md:text-2xl font-bold font-serif text-[#C9A84C]">
                     {isEn ? "Talent shouldn't be limited by family income." : "才华，绝不应该被低收入阻碍"}
@@ -683,7 +683,7 @@ const YouthPrograms: React.FC = () => {
                 {/* Program 2: Dream Film Project */}
                 <div className="bg-white rounded-3xl overflow-hidden shadow-md border border-gray-100 flex flex-col hover:shadow-lg transition-shadow">
                   <div className="h-60 bg-gray-200 relative">
-                    <img loading="lazy" src="/images/ext/u8238228639-behind-the-scenes-photo-of-a-real-childrens-movie-5253418c-4b1d-4d9b-8f51-219cc38fdef7-3.png" alt="Children's Film Project" className="w-full h-full object-cover" width="1200" height="800" />
+                    <img loading="lazy" src="/images/ext/u8238228639-behind-the-scenes-photo-of-a-real-childrens-movie-5253418c-4b1d-4d9b-8f51-219cc38fdef7-3-web.jpg" alt="Children's Film Project" className="w-full h-full object-cover" width="1200" height="800" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                     <div className="absolute bottom-6 left-6 text-white">
                       <div className="flex items-center gap-2 mb-1.5 text-[#C9A84C] font-bold text-xs uppercase tracking-widest">
@@ -703,8 +703,8 @@ const YouthPrograms: React.FC = () => {
                         {isEn ? "Featured Production: 'The Garden'" : "优秀荣誉案例：《花园 (The Garden)》"}
                       </h4>
                       <div className="grid grid-cols-2 gap-4 mb-3">
-                        <img loading="lazy" src="/images/ext/MV5-BNWI3-Mj-I2-NDIt-Yj-Ix-Mi00-MGM4-LTlk-Mz-Qt-Mm-Rk-MDQ0-ZDRj-OWU5-Xk-Ey-Xk-Fqc-Gc-V1.jpg" alt="Film Poster 1" className="w-full h-36 rounded shadow-sm object-cover" width="420" height="280" />
-                        <img loading="lazy" src="/images/ext/Gemini-Generated-Image-jtsengjtsengjtse.png" alt="Film Poster 2" className="w-full h-36 rounded shadow-sm object-cover" width="420" height="280" />
+                        <img loading="lazy" src="/images/ext/MV5-BNWI3-Mj-I2-NDIt-Yj-Ix-Mi00-MGM4-LTlk-Mz-Qt-Mm-Rk-MDQ0-ZDRj-OWU5-Xk-Ey-Xk-Fqc-Gc-V1-web.jpg" alt="Film Poster 1" className="w-full h-36 rounded shadow-sm object-cover" width="420" height="280" />
+                        <img loading="lazy" src="/images/ext/Gemini-Generated-Image-jtsengjtsengjtse-web.jpg" alt="Film Poster 2" className="w-full h-36 rounded shadow-sm object-cover" width="420" height="280" />
                       </div>
                       <p className="text-[11px] text-gfa-slate font-semibold leading-relaxed">
                         ★ {isEn ? "Winner: Best Family Film at Golden State Film Festival" : "荣获：金州国际电影节 (Golden State) 最佳家庭动作类短片奖"}
@@ -721,7 +721,7 @@ const YouthPrograms: React.FC = () => {
                 {/* Program 3: Special Needs */}
                 <div className="bg-white rounded-3xl overflow-hidden shadow-md border border-gray-100 flex flex-col hover:shadow-lg transition-shadow">
                   <div className="h-60 bg-gray-200 relative">
-                    <img loading="lazy" src="/images/ext/Chat-GPT-Image-2026-3-23-12-23-04.png" alt="Film Therapy" className="w-full h-full object-cover" width="1200" height="800" />
+                    <img loading="lazy" src="/images/ext/Chat-GPT-Image-2026-3-23-12-23-04-web.jpg" alt="Film Therapy" className="w-full h-full object-cover" width="1200" height="800" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                     <div className="absolute bottom-6 left-6 text-white">
                       <div className="flex items-center gap-2 mb-1.5 text-[#C9A84C] font-bold text-xs uppercase tracking-widest">

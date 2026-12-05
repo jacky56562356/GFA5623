@@ -15,7 +15,7 @@ const ProgramDiverseEthnicity: React.FC = () => {
       <div className="relative bg-[#1A2B4A] py-5 mb-3 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img fetchPriority="high" 
-            src="/images/ext/photo-1611162617474-5b21e879e113.jpg" 
+            src="/images/ext/photo-1611162617474-5b21e879e113-web.jpg" 
             alt="AI Filmmaking" 
             className="w-full h-full object-cover opacity-30 grayscale"
            width="1200" height="800"   />
@@ -83,7 +83,7 @@ const ProgramDiverseEthnicity: React.FC = () => {
         </section>
 
         <section className="bg-gfa-inkBlack text-white p-12 rounded-[40px] text-center shadow-2xl relative overflow-hidden">
-          <div className="absolute inset-0 z-0 bg-[url('/images/ext/photo-1550745165-9bc0b252726f.jpg')] opacity-10 bg-cover bg-center"></div>
+          <div className="absolute inset-0 z-0 bg-[url('/images/ext/photo-1550745165-9bc0b252726f-web.jpg')] opacity-10 bg-cover bg-center"></div>
           <div className="relative z-10">
              <h3 className="text-3xl font-bold font-serif mb-3 text-[#C9A84C]">
                 {"Who is this for?"}

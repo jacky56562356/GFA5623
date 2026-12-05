@@ -15,7 +15,7 @@ const Membership: React.FC = () => {
       {/* Global Background Image */}
       <div className="fixed inset-0 z-0 opacity-[0.05] pointer-events-none">
         <img fetchPriority="high" 
-          src="/images/ext/photo-1451187580459-43490279c0fa.jpg" 
+          src="/images/ext/photo-1451187580459-43490279c0fa-web.jpg" 
           alt="Global Cinematic Background" 
           className="w-full h-full object-cover"
          width="1200" height="800"   />
@@ -25,7 +25,7 @@ const Membership: React.FC = () => {
       <div className="relative bg-gfa-inkBlack py-4 mb-3 shadow-2xl overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20 grayscale">
           <img loading="lazy" 
-            src="/images/ext/photo-1517048676732-d65bc937f952.jpg" 
+            src="/images/ext/photo-1517048676732-d65bc937f952-web.jpg" 
             alt="Header Background" 
             className="w-full h-full object-cover"
            width="1200" height="800"   />
@@ -63,7 +63,7 @@ const Membership: React.FC = () => {
 
               <div className="p-10 bg-gfa-inkBlack text-white rounded-[32px] shadow-2xl border border-white/5 relative overflow-hidden group">
                 <div className="absolute inset-0 opacity-20 group-hover:scale-110 transition-transform duration-1000">
-                  <img loading="lazy"  src="/images/membership-network.jpg" alt="Network" className="w-full h-full object-cover grayscale"  width="1200" height="800"   />
+                  <img loading="lazy"  src="/images/membership-network-web.jpg" alt="Network" className="w-full h-full object-cover grayscale"  width="1200" height="800"   />
                 </div>
                 <div className="relative z-10">
                   <ShieldCheck className="w-10 h-10 text-gfa-gold mb-3" />
@@ -116,9 +116,9 @@ const Membership: React.FC = () => {
                         <div className="md:w-1/3 relative overflow-hidden min-h-[250px]">
                           <img loading="lazy" 
                             src={
-                              i === 0 ? "/images/ext/photo-1556761175-4b46a572b786.jpg" :
-                              i === 1 ? "/images/ext/photo-1523240795612-9a054b0db644.jpg" :
-                              "/images/ext/photo-1542204165-65bf26472b9b.jpg"
+                              i === 0 ? "/images/ext/photo-1556761175-4b46a572b786-web.jpg" :
+                              i === 1 ? "/images/ext/photo-1523240795612-9a054b0db644-web.jpg" :
+                              "/images/ext/photo-1542204165-65bf26472b9b-web.jpg"
                             }
                             alt={tier.name}
                             className="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700"

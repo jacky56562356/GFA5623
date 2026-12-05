@@ -14,7 +14,7 @@ const ProgramPlatformAlliance: React.FC = () => {
       <div className="relative bg-[#1A2B4A] py-5 mb-3 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img fetchPriority="high" 
-            src="/images/ext/photo-1485846234645-a62644f84728-3.jpg" 
+            src="/images/ext/photo-1485846234645-a62644f84728-3-web.jpg" 
             alt="Hollywood Career" 
             className="w-full h-full object-cover opacity-30 grayscale"
            width="1200" height="800"   />
@@ -38,7 +38,7 @@ const ProgramPlatformAlliance: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             <div className="bg-white rounded-[32px] overflow-hidden shadow-md border border-gfa-border group">
                <div className="h-48 overflow-hidden">
-                 <img loading="lazy"  src="/images/ext/photo-1516321497487-e288fb19713f.jpg" alt="Mentorship" className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"  width="1200" height="800"   />
+                 <img loading="lazy"  src="/images/ext/photo-1516321497487-e288fb19713f-web.jpg" alt="Mentorship" className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"  width="1200" height="800"   />
                </div>
                <div className="p-8">
                  <h3 className="text-2xl font-bold font-serif text-gfa-inkBlack mb-3">
@@ -52,7 +52,7 @@ const ProgramPlatformAlliance: React.FC = () => {
 
             <div className="bg-white rounded-[32px] overflow-hidden shadow-md border border-gfa-border group">
                <div className="h-48 overflow-hidden">
-                 <img loading="lazy" src="/images/ext/photo-1542204165-65bf26472b9b.jpg" alt="On set" className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"  width="1200" height="800"   />
+                 <img loading="lazy" src="/images/ext/photo-1542204165-65bf26472b9b-web.jpg" alt="On set" className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"  width="1200" height="800"   />
                </div>
                <div className="p-8">
                  <h3 className="text-2xl font-bold font-serif text-gfa-inkBlack mb-3">
@@ -66,7 +66,7 @@ const ProgramPlatformAlliance: React.FC = () => {
 
             <div className="bg-white rounded-[32px] overflow-hidden shadow-md border border-gfa-border group">
                <div className="h-48 overflow-hidden">
-                 <img loading="lazy" src="/images/ext/photo-1536440136628-849c177e76a1.jpg" alt="Portfolio" className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"  width="1200" height="800"   />
+                 <img loading="lazy" src="/images/ext/photo-1536440136628-849c177e76a1-web.jpg" alt="Portfolio" className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"  width="1200" height="800"   />
                </div>
                <div className="p-8">
                  <h3 className="text-2xl font-bold font-serif text-gfa-inkBlack mb-3">
@@ -80,7 +80,7 @@ const ProgramPlatformAlliance: React.FC = () => {
 
             <div className="bg-white rounded-[32px] overflow-hidden shadow-md border border-gfa-border group">
                <div className="h-48 overflow-hidden">
-                 <img loading="lazy" src="/images/ext/photo-1503676260728-1c00da094a0b.jpg" alt="Festivals" className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"  width="1200" height="800"   />
+                 <img loading="lazy" src="/images/ext/photo-1503676260728-1c00da094a0b-web.jpg" alt="Festivals" className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"  width="1200" height="800"   />
                </div>
                <div className="p-8">
                  <h3 className="text-2xl font-bold font-serif text-gfa-inkBlack mb-3">
