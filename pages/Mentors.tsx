@@ -22,7 +22,7 @@ const mentors: Mentor[] = [
     id: 1,
     name: "Robert M.",
     roleEn: "Executive Producer",
-    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&q=80",
+    image: "/images/ext/photo-1560250097-0b93528c311a.jpg",
     bioEn: "Veteran producer with a track record of supporting breakthrough independent films and emerging talents.",
     expertiseEn: ["Film Production", "Project Financing", "Talent Development"]
   },
@@ -30,7 +30,7 @@ const mentors: Mentor[] = [
     id: 2,
     name: "Sarah W.",
     roleEn: "Indie Film Director",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&q=80",
+    image: "/images/ext/photo-1573496359142-b8d87734a5a2.jpg",
     bioEn: "Award-winning director with a passion for storytelling. Specializes in character-driven narratives.",
     expertiseEn: ["Directing", "Storytelling", "Character Development"]
   },
@@ -38,7 +38,7 @@ const mentors: Mentor[] = [
     id: 3,
     name: "David C.",
     roleEn: "Cinematographer",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&q=80",
+    image: "/images/ext/photo-1472099645785-5658abf4ff4e.jpg",
     bioEn: "Worked on numerous commercial and independent projects. Provides guidance on visual storytelling.",
     expertiseEn: ["Cinematography", "Visual Storytelling", "Lighting"]
   },
@@ -46,7 +46,7 @@ const mentors: Mentor[] = [
     id: 4,
     name: "Emily T.",
     roleEn: "Screenwriter",
-    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&q=80",
+    image: "/images/ext/photo-1580489944761-15a19d654956.jpg",
     bioEn: "Focuses on script development and narrative structure. Helps emerging writers find their voice.",
     expertiseEn: ["Screenwriting", "Script Development", "Narrative Structure"]
   }

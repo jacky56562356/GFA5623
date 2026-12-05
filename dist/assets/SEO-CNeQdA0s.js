@@ -1,2 +1,0 @@
-import{u as o,r as s}from"./index-D5w62G4i.js";const l=({title:a,description:t})=>{const{t:m}=o();return s.useEffect(()=>{var n;const c=((n=m.meta)==null?void 0:n.siteName)||"Global Film Alliance";if(document.title=`${a} | ${c}`,t){let e=document.querySelector('meta[name="description"]');e||(e=document.createElement("meta"),e.setAttribute("name","description"),document.head.appendChild(e)),e.setAttribute("content",t)}},[a,t,m]),null};export{l as S};
-//# sourceMappingURL=SEO-CNeQdA0s.js.map

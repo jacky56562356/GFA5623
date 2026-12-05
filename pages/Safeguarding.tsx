@@ -19,7 +19,7 @@ const Safeguarding: React.FC = () => {
       <div className="relative bg-[#1A2B4A] py-5 mb-4 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img fetchPriority="high" 
-            src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1529390079861-591de354faf5%3Fq%3D80%26w%3D2070%26auto%3Dformat%26fit%3Dcrop&w=1200&output=webp" 
+            src="/images/ext/photo-1529390079861-591de354faf5.jpg" 
             alt="Protecting Youth" 
             className="w-full h-full object-cover opacity-25 grayscale"
            width="1200" height="800"   />
@@ -68,15 +68,15 @@ const Safeguarding: React.FC = () => {
              
              {/* Photo Collage */}
              <div className="grid grid-cols-2 gap-4">
-               <img loading="lazy"  src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1573164713988-8665fc963095%3Fq%3D80%26w%3D2069%26auto%3Dformat%26fit%3Dcrop&w=1200&output=webp" alt="Youth reading" className="w-full h-64 object-cover rounded-[32px] shadow-lg"  width="1200" height="800"   />
-               <img loading="lazy" src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1488521787991-ed7bbaae773c%3Fq%3D80%26w%3D2070%26auto%3Dformat%26fit%3Dcrop&w=1200&output=webp" alt="Youth smiling" className="w-full h-48 object-cover rounded-[32px] shadow-lg mt-4"  width="1200" height="800"   />
+               <img loading="lazy"  src="/images/ext/photo-1573164713988-8665fc963095.jpg" alt="Youth reading" className="w-full h-64 object-cover rounded-[32px] shadow-lg"  width="1200" height="800"   />
+               <img loading="lazy" src="/images/ext/photo-1488521787991-ed7bbaae773c.jpg" alt="Youth smiling" className="w-full h-48 object-cover rounded-[32px] shadow-lg mt-4"  width="1200" height="800"   />
              </div>
           </div>
         </section>
 
         {/* Protection Framework */}
         <section className="bg-gfa-inkBlack text-white py-4 px-12 md:px-20 rounded-[40px] shadow-2xl relative overflow-hidden">
-           <div className="absolute inset-0 opacity-10 bg-[url('https://images.unsplash.com/photo-1511632765486-a01980e01a18?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center mix-blend-overlay"></div>
+           <div className="absolute inset-0 opacity-10 bg-[url('/images/ext/photo-1511632765486-a01980e01a18.jpg')] bg-cover bg-center mix-blend-overlay"></div>
            
            <div className="relative z-10 text-center mb-4">
              <h2 className="text-4xl md:text-5xl font-bold font-serif text-white mb-3">
@@ -115,13 +115,13 @@ const Safeguarding: React.FC = () => {
         {/* More Images */}
         <section className="grid grid-cols-1 md:grid-cols-3 gap-4">
            <div className="aspect-[4/3] rounded-[32px] overflow-hidden shadow-lg border border-gfa-border">
-              <img loading="lazy" src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1516321497487-e288fb19713f%3Fq%3D80%26w%3D2070%26auto%3Dformat%26fit%3Dcrop&w=1200&output=webp" alt="Mentorship" className="w-full h-full object-cover"  width="1200" height="800"   />
+              <img loading="lazy" src="/images/ext/photo-1516321497487-e288fb19713f.jpg" alt="Mentorship" className="w-full h-full object-cover"  width="1200" height="800"   />
            </div>
            <div className="aspect-[4/3] rounded-[32px] overflow-hidden shadow-lg border border-gfa-border">
               <img loading="lazy" src="/images/safeguarding-mentorship.jpg" alt="Mentorship 2" className="w-full h-full object-cover"  width="1200" height="800"   />
            </div>
            <div className="aspect-[4/3] rounded-[32px] overflow-hidden shadow-lg border border-gfa-border">
-              <img loading="lazy" src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1503676260728-1c00da094a0b%3Fq%3D80%26w%3D2022%26auto%3Dformat%26fit%3Dcrop&w=1200&output=webp" alt="Mentorship 3" className="w-full h-full object-cover"  width="1200" height="800"   />
+              <img loading="lazy" src="/images/ext/photo-1503676260728-1c00da094a0b.jpg" alt="Mentorship 3" className="w-full h-full object-cover"  width="1200" height="800"   />
            </div>
         </section>
 

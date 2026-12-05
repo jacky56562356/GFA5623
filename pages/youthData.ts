@@ -212,7 +212,7 @@ export const CAMP_LIST: CampSession[] = [
       { step: "Days 6-9", detail: "On-set production. Active shooting with professional setups and high-end cinema cams." },
       { step: "Days 10-12", detail: "Editing, ADR sound recording, color grading, and final export." }
     ],
-    imageUrl: "https://wsrv.nl/?url=i.ibb.co/xSc1fNkg/Chat-GPT-Image-2026-5-6-18-06-00.png&w=640&output=webp"
+    imageUrl: "/images/ext/Chat-GPT-Image-2026-5-6-18-06-00.png"
   },
   {
     id: "camp_explorer",
@@ -235,7 +235,7 @@ export const CAMP_LIST: CampSession[] = [
       { step: "Day 4", detail: "The Big Shoot: Green-screen production using virtual set backgrounds." },
       { step: "Day 5", detail: "Rough cuts, title credits design, and family soft screening." }
     ],
-    imageUrl: "https://wsrv.nl/?url=i.ibb.co/ycRFxBZ4/Chat-GPT-Image-2026-3-23-12-23-04.png&w=640&output=webp"
+    imageUrl: "/images/ext/Chat-GPT-Image-2026-3-23-12-23-04.png"
   },
   {
     id: "camp_ai",

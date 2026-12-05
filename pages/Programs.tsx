@@ -17,25 +17,25 @@ const Programs: React.FC = () => {
       title: "Film Awards Ceremony",
       desc: "Celebrating young creatives and emerging directors on Hollywood's biggest stages.",
       link: "/programs/awards",
-      image: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1974&auto=format&fit=crop"
+      image: "/images/ext/photo-1514525253161-7a46d19cd819.jpg"
     },
     {
       title: "Emerging Director Support",
       desc: "Providing mentorship, grants, and practical set resources to guide new directors in bringing their vision to life.",
       link: "/programs/emerging-director",
-      image: "https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=1974&auto=format&fit=crop"
+      image: "/images/ext/photo-1544717305-2782549b5136.jpg"
     },
     {
       title: "Global Film Platform Alliance",
       desc: "Partnering with major streaming networks, theaters, and global festivals to amplify young voices worldwide.",
       link: "/programs/platform-alliance",
-      image: "https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=2070&auto=format&fit=crop"
+      image: "/images/ext/photo-1626814026160-2237a95fc5a0-2.jpg"
     },
     {
       title: "Diverse Ethnicity Film Support",
       desc: "Funding and spotlighting underrepresented cultural stories globally, ensuring every ethnicity has a voice in cinema.",
       link: "/programs/diverse-ethnicity",
-      image: "https://images.unsplash.com/photo-1573164713988-8665fc963095?q=80&w=2069&auto=format&fit=crop"
+      image: "/images/ext/photo-1573164713988-8665fc963095.jpg"
     }
   ];
 
@@ -47,7 +47,7 @@ const Programs: React.FC = () => {
       <div className="relative bg-[#1A2B4A] py-5 mb-3 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img fetchPriority="high" 
-            src="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1200&auto=format&fit=crop" 
+            src="/images/ext/photo-1485846234645-a62644f84728.jpg" 
             alt="Programs Background" 
             className="w-full h-full object-cover opacity-20 grayscale"
            width="1200" height="800"   />

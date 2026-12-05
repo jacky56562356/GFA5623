@@ -15,7 +15,7 @@ const Membership: React.FC = () => {
       {/* Global Background Image */}
       <div className="fixed inset-0 z-0 opacity-[0.05] pointer-events-none">
         <img fetchPriority="high" 
-          src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1451187580459-43490279c0fa%3Fq%3D80%26w%3D2072%26auto%3Dformat%26fit%3Dcrop&w=1200&output=webp" 
+          src="/images/ext/photo-1451187580459-43490279c0fa.jpg" 
           alt="Global Cinematic Background" 
           className="w-full h-full object-cover"
          width="1200" height="800"   />
@@ -25,7 +25,7 @@ const Membership: React.FC = () => {
       <div className="relative bg-gfa-inkBlack py-4 mb-3 shadow-2xl overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20 grayscale">
           <img loading="lazy" 
-            src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1517048676732-d65bc937f952%3Fq%3D80%26w%3D2070%26auto%3Dformat%26fit%3Dcrop&w=1200&output=webp" 
+            src="/images/ext/photo-1517048676732-d65bc937f952.jpg" 
             alt="Header Background" 
             className="w-full h-full object-cover"
            width="1200" height="800"   />
@@ -116,9 +116,9 @@ const Membership: React.FC = () => {
                         <div className="md:w-1/3 relative overflow-hidden min-h-[250px]">
                           <img loading="lazy" 
                             src={
-                              i === 0 ? "https://images.unsplash.com/photo-1556761175-4b46a572b786?q=80&w=1974&auto=format&fit=crop" :
-                              i === 1 ? "https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=2070&auto=format&fit=crop" :
-                              "https://images.unsplash.com/photo-1542204165-65bf26472b9b?q=80&w=1974&auto=format&fit=crop"
+                              i === 0 ? "/images/ext/photo-1556761175-4b46a572b786.jpg" :
+                              i === 1 ? "/images/ext/photo-1523240795612-9a054b0db644.jpg" :
+                              "/images/ext/photo-1542204165-65bf26472b9b.jpg"
                             }
                             alt={tier.name}
                             className="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700"

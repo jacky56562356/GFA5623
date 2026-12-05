@@ -32,7 +32,7 @@ const FamilyGuide: React.FC = () => {
       <section className="relative h-[50vh] min-h-[400px] flex items-center justify-center overflow-hidden bg-gfa-inkBlack pt-5">
         <div className="absolute inset-0 z-0">
           <img fetchPriority="high" 
-            src="https://wsrv.nl/?url=i.ibb.co%2FF4jckgZp%2FChat-GPT-Image-2026-1-25-15-29-13.png&w=1200&output=webp" 
+            src="/images/ext/Chat-GPT-Image-2026-1-25-15-29-13.png" 
             alt="Family reviewing a script" 
             className="w-full h-full object-cover opacity-30 mix-blend-luminosity" 
            width="1200" height="800"   />
