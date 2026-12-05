@@ -118,7 +118,7 @@ const Safeguarding: React.FC = () => {
               <img loading="lazy" src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1516321497487-e288fb19713f%3Fq%3D80%26w%3D2070%26auto%3Dformat%26fit%3Dcrop&w=1200&output=webp" alt="Mentorship" className="w-full h-full object-cover"  width="1200" height="800"   />
            </div>
            <div className="aspect-[4/3] rounded-[32px] overflow-hidden shadow-lg border border-gfa-border">
-              <img loading="lazy" src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1604928141064-207cea6f5722%3Fq%3D80%26w%3D2070%26auto%3Dformat%26fit%3Dcrop&w=1200&output=webp" alt="Mentorship 2" className="w-full h-full object-cover"  width="1200" height="800"   />
+              <img loading="lazy" src="/images/safeguarding-mentorship.jpg" alt="Mentorship 2" className="w-full h-full object-cover"  width="1200" height="800"   />
            </div>
            <div className="aspect-[4/3] rounded-[32px] overflow-hidden shadow-lg border border-gfa-border">
               <img loading="lazy" src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1503676260728-1c00da094a0b%3Fq%3D80%26w%3D2022%26auto%3Dformat%26fit%3Dcrop&w=1200&output=webp" alt="Mentorship 3" className="w-full h-full object-cover"  width="1200" height="800"   />

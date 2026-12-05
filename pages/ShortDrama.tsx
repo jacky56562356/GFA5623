@@ -821,7 +821,7 @@ export default function ShortDrama() {
                   <div>
                     <h3 className="text-base font-serif text-[#C9A84C] mb-3 border-b border-[#252525] pb-1">{'Official Program Book'}</h3>
                     <div className="mb-4 overflow-hidden rounded-[16px]">
-                      <img loading="lazy" src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1552596205-db43df024090%3Fq%3D80%26w%3D2670%26auto%3Dformat%26fit%3Dcrop&w=1200&output=webp" referrerPolicy="no-referrer" alt="Program Book" className="w-full h-32 object-cover opacity-60 border border-[#252525] rounded-[16px]"  width="1200" height="800"   />
+                      <img loading="lazy" src="/images/shortdrama-program-book.jpg" referrerPolicy="no-referrer" alt="Program Book" className="w-full h-32 object-cover opacity-60 border border-[#252525] rounded-[16px]"  width="1200" height="800"   />
                     </div>
                     <div className="grid grid-cols-1 gap-3">
                       {ITEM_CATALOG.ads_book.map((item: any) => (
@@ -890,7 +890,7 @@ export default function ShortDrama() {
             <section id="step5">
                <SectionTitle step="5" en="Production Team Pitch" zh="" />
                <div className="mb-6 overflow-hidden rounded-[20px]">
-                  <img loading="lazy" src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1559532297-c6a6f6fcd1bb%3Fq%3D80%26w%3D2670%26auto%3Dformat%26fit%3Dcrop&w=1200&output=webp" referrerPolicy="no-referrer" alt="Pitch" className="w-full h-48 object-cover opacity-60 border border-[#252525] rounded-[20px]"  width="1200" height="800"   />
+                  <img loading="lazy" src="/images/shortdrama-pitch.jpg" referrerPolicy="no-referrer" alt="Pitch" className="w-full h-48 object-cover opacity-60 border border-[#252525] rounded-[20px]"  width="1200" height="800"   />
                </div>
                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                  {ITEM_CATALOG.pitch.map(item => <CardItem key={item.id} item={item} />)}

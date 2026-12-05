@@ -247,7 +247,7 @@ const Home: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <div className="relative overflow-hidden border border-gfa-border/20 rounded-3xl p-8 shadow-sm hover:shadow-lg hover:border-gfa-gold/50 transition-all group">
                <div className="absolute inset-0 z-0 bg-blue-950">
-                 <img loading="lazy" src="https://wsrv.nl/?url=images.unsplash.com%2Fphoto-1540614099511-9a7dc92323f4%3Fw%3D800%26auto%3Dformat%26fit%3Dcrop%26q%3D60&w=1200&output=webp" alt="" className="w-full h-full object-cover opacity-20 mix-blend-overlay group-hover:scale-105 transition-transform duration-700"  width="1200" height="800"   />
+                 <img loading="lazy" src="/images/home-card-bg.jpg" alt="" className="w-full h-full object-cover opacity-20 mix-blend-overlay group-hover:scale-105 transition-transform duration-700"  width="1200" height="800"   />
                  <div className="absolute inset-0 bg-gradient-to-br from-blue-900/90 to-blue-950/95"></div>
                </div>
                <div className="relative z-10">

@@ -166,7 +166,7 @@ const Certification: React.FC = () => {
                           <img loading="lazy" 
                             src={
                               i === 0 ? "https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=2070&auto=format&fit=crop" :
-                              i === 1 ? "https://images.unsplash.com/photo-1521791136364-798a730bb361?q=80&w=2070&auto=format&fit=crop" :
+                              i === 1 ? "/images/cert-training.jpg" :
                               "https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2011&auto=format&fit=crop"
                             }
                             alt={cat.title}
