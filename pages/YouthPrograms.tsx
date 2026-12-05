@@ -95,6 +95,27 @@ const YouthPrograms: React.FC = () => {
           w.gtag('event', 'conversion', { send_to: 'AW-17628558148/p0qDCP-vtMUdEMTm-dVB' });
         }
       } catch (e) { /* analytics must never block a successful registration */ }
+
+      // Email notification to GFA (same formsubmit channel as the Contact page).
+      // Notification only: any failure here must never affect the registration itself.
+      try {
+        await fetch('https://formsubmit.co/ajax/jacky@gfafilm.org', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            _subject: `New Youth Program Registration - ${payload.childName}`,
+            _template: 'table',
+            parentName: payload.parentName,
+            email: payload.email,
+            phone: payload.phone,
+            childName: payload.childName,
+            childAge: payload.childAge,
+            program: payload.program,
+            filmmakingExperience: payload.filmmakingExperience,
+            message: payload.message || ''
+          })
+        });
+      } catch (e) { /* email notification is best-effort only */ }
       
       // Reset form fields
       setFormData({
