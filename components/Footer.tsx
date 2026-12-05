@@ -39,7 +39,7 @@ const Footer: React.FC = () => {
           </h3>
           <div className="space-y-4 text-sm text-gray-300 font-light">
             <Link to="/about" className="block hover:text-white transition-colors hover:translate-x-1 duration-300">{'About Us'}</Link>
-            <Link to="/programs" className="block hover:text-white transition-colors hover:translate-x-1 duration-300">{'Programs & Initiatives'}</Link>
+            <Link to="/youth-programs" className="block hover:text-white transition-colors hover:translate-x-1 duration-300">{'Programs & Initiatives'}</Link>
             <Link to="/youth-programs" className="block hover:text-white transition-colors hover:translate-x-1 duration-300">{'Youth Programs'}</Link>
             <Link to="/filmmaker-support" className="block hover:text-white transition-colors hover:translate-x-1 duration-300">{'Filmmaker Support'}</Link>
             <Link to="/golden-feather-awards" className="block hover:text-white transition-colors hover:translate-x-1 duration-300">{'Golden Feather Awards'}</Link>
