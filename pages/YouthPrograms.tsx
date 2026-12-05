@@ -87,6 +87,14 @@ const YouthPrograms: React.FC = () => {
       // Keep track of the submitter's email to show on receipt
       setSubmittedEmail(formData.email);
       setSubmissionSuccess(true);
+
+      // Google Ads conversion: Contact Form Submit (AW-17628558148)
+      try {
+        const w = window as any;
+        if (typeof w.gtag === 'function') {
+          w.gtag('event', 'conversion', { send_to: 'AW-17628558148/p0qDCP-vtMUdEMTm-dVB' });
+        }
+      } catch (e) { /* analytics must never block a successful registration */ }
       
       // Reset form fields
       setFormData({
