@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { Suspense } from 'react';
 import { LocaleProvider } from './LocaleContext';
 import { AuthProvider } from './lib/AuthContext';
@@ -50,6 +50,7 @@ function App() {
             <Route path="/youth-programs" element={<YouthPrograms />} />
             <Route path="/family-guide" element={<FamilyGuide />} />
             <Route path="/golden-feather-awards" element={<Awards />} />
+            <Route path="/awards" element={<Navigate to="/golden-feather-awards" replace />} />
             <Route path="/award-submission" element={<AwardSubmission />} />
             <Route path="/short-drama" element={<ShortDrama />} />
             <Route path="/competition" element={<Competition />} />
