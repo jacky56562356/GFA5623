@@ -16,7 +16,7 @@ const ContactThankYou: React.FC = () => {
   useEffect(() => {
     if (window.gtag) {
       window.gtag('event', 'conversion', {
-        'send_to': 'AW-17628558148/zZWHCP_AjrccEMTm-dVB',
+        'send_to': 'AW-17628558148/p0qDCP-vtMUdEMTm-dVB',
         'value': 1.0,
         'currency': 'USD'
       });
