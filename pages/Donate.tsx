@@ -92,9 +92,8 @@ const Donate: React.FC = () => {
 
   return (
     <div className="font-sans">
-      <div style={{ position: "absolute", left: "-9999px" }}>\n<h1>Donate to Global Film Alliance - Support Youth Film Education</h1>\n<p>Your donation to Global Film Alliance (GFA) supports youth film education, Hollywood professional training, and emerging filmmaker development. GFA is a U.S. 501(c)(3) nonprofit organization. All donations are tax-deductible.</p>\n<p>EIN: 33-4817276. Every dollar goes directly to supporting youth filmmakers, summer camp scholarships, equipment access, and film festival participation.</p>\n<p>Donation options: One-time donation or monthly recurring support. All major credit cards accepted. Donate securely at gfaalliance.org/donate.</p>\n<p>Contact: office@gfafilm.org, 626-677-8017. Global Film Alliance Inc., 17800 Castleton St, Suite 173, City of Industry, CA 91748.</p>\n</div>\n      <SEO title="Donate | Global Film Alliance" />
+      <SEO title="Donate | Global Film Alliance" />
 
-      {}
       <section className="bg-[#0D1B2A] text-white min-h-[90vh] flex flex-col justify-center relative overflow-hidden pt-3 md:pt-4 pb-5">
         <div className="container-gfa max-w-4xl mx-auto px-4 text-center relative z-10">
           <div className="inline-block bg-[#C9A043]/10 border border-[#C9A043]/30 px-6 py-2 rounded-full mb-4">
@@ -318,8 +317,7 @@ const Donate: React.FC = () => {
                  <div className="mb-4 bg-white px-3 py-2 border rounded-lg break-all">
                    <p className="font-semibold text-[#0D1B2A] mb-1">Bank of America</p>
                    <p>Account Name: Global Film Alliance Inc</p>
-                   <p>Account: 325298651143</p>
-                   <p>Routing: 026009593</p>
+                   <p>For account and routing numbers, please contact us at office@gfafilm.org</p>
                  </div>
                  
                  <p className="mb-2 font-bold">{"Check Payable to:"}</p>

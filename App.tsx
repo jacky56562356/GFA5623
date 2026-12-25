@@ -75,6 +75,17 @@ function App() {
             <Route path="/policy/terms" element={<PolicyPage type="terms" />} />
             <Route path="/policy/consent" element={<PolicyPage type="consent" />} />
             <Route path="/policy/content" element={<PolicyPage type="content" />} />
+
+            {/* Legacy & ad landing URLs (added 2026-12-25: these URLs previously rendered blank) */}
+            <Route path="/youth-programs/summer-camp" element={<YouthPrograms />} />
+            <Route path="/youth-programs/teen-classes" element={<YouthPrograms />} />
+            <Route path="/youth-classes" element={<YouthPrograms />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/terms-of-service" element={<PolicyPage type="terms" />} />
+            <Route path="/cookie-policy" element={<PolicyPage type="consent" />} />
+            <Route path="/contact-us" element={<Contact />} />
+            <Route path="/programs" element={<Navigate to="/youth-programs" replace />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
             </Suspense>
           </Layout>
