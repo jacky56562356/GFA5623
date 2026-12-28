@@ -2,7 +2,7 @@ import React from 'react';
 import { useLocale } from '../LocaleContext.tsx';
 import { Locale } from '../types.ts';
 import SEO from '../components/SEO.tsx';
-import { Users, Presentation, Briefcase, ArrowRight } from 'lucide-react';
+import { Users, Presentation, Briefcase, ArrowRight, Check } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const GetInvolved: React.FC = () => {
@@ -68,6 +68,77 @@ const GetInvolved: React.FC = () => {
               </div>
 
            </div>
+        </div>
+      </section>
+
+      {/* Corporate Partnership */}
+      <section className="py-5 md:py-16 bg-[#0D1B2A] text-white">
+        <div className="container-gfa max-w-6xl mx-auto px-4">
+          <div className="text-center mb-4">
+            <h2 className="text-3xl md:text-5xl font-bold font-serif mb-4">
+              {"Corporate Partnership"}
+            </h2>
+            <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+              {"Connect your brand with the next generation of Hollywood talent. Every sponsorship dollar goes directly to GFA's youth film education and filmmaker support programs."}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-start mb-4">
+            <div className="border border-white/10 rounded-3xl p-8 bg-white/5">
+              <div className="bg-white/10 text-white font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full inline-block mb-3"> Community Partner </div>
+              <div className="text-4xl font-serif font-bold text-[#C9A043] mb-4 border-b border-white/10 pb-3">$1,000+</div>
+              <ul className="space-y-4 mb-5 text-sm text-gray-300 font-light">
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Website acknowledgment"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Social media shoutout (1x)"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Annual report listing"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Digital certificate"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Priority event invites"}</li>
+              </ul>
+              <a href="mailto:office@gfafilm.org?subject=Corporate%20Partnership%20—%20Community%20Partner" className="block text-center w-full border border-white hover:bg-white hover:text-[#0D1B2A] py-3 rounded-full font-bold text-sm tracking-wide transition-colors">
+                {"Become Community Partner"}
+              </a>
+            </div>
+
+            <div className="border border-white/20 rounded-3xl p-8 bg-white/10 shadow-2xl">
+              <div className="bg-white/20 text-white font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full inline-block mb-3"> Silver Partner </div>
+              <div className="text-4xl font-serif font-bold text-white mb-4 border-b border-white/20 pb-3">$5,000+</div>
+              <ul className="space-y-4 mb-5 text-sm text-gray-200 font-light">
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Logo on website"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Event brand integration"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Golden Feather Awards VIP seats (2)"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Social media shoutouts (3x)"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Annual report listing"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Digital certificate"}</li>
+              </ul>
+              <a href="mailto:office@gfafilm.org?subject=Corporate%20Partnership%20—%20Silver%20Partner" className="block text-center w-full bg-white hover:bg-gray-200 text-[#0D1B2A] py-3 rounded-full font-bold text-sm tracking-wide transition-colors shadow-lg">
+                {"Become Silver Partner"}
+              </a>
+            </div>
+
+            <div className="border border-[#C9A043]/50 rounded-3xl p-8 bg-[#C9A043]/5">
+              <div className="bg-[#C9A043] text-[#0D1B2A] font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full inline-block mb-3"> Gold Partner </div>
+              <div className="text-4xl font-serif font-bold text-[#C9A043] mb-4 border-b border-[#C9A043]/20 pb-3">$10,000+</div>
+              <ul className="space-y-4 mb-5 text-sm text-gray-300 font-light">
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Premium logo placement"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"All events brand integration"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Golden Feather Awards VIP seats (4)"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Grand finale brand exposure"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Dedicated social feature"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Annual report cover acknowledgment"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Joint press release"}</li>
+                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Exclusive content collabs"}</li>
+              </ul>
+              <a href="mailto:office@gfafilm.org?subject=Corporate%20Partnership%20—%20Gold%20Partner" className="block text-center w-full bg-[#C9A043] hover:bg-[#b08e3d] text-[#0D1B2A] py-3 rounded-full font-bold text-sm tracking-wide transition-colors">
+                {"Become Gold Partner"}
+              </a>
+            </div>
+          </div>
+
+          <div className="text-center text-gray-400 font-light text-sm bg-white/5 py-4 rounded-xl border border-white/10 max-w-2xl mx-auto">
+             {"For custom partnership packages, please contact:"} <br className="md:hidden" />
+             <a href="mailto:office@gfafilm.org" className="text-[#C9A043] font-bold mx-2"> office@gfafilm.org </a> |
+             <span className="text-white ml-2">626-677-8017</span>
+          </div>
         </div>
       </section>
 

@@ -26,9 +26,9 @@ const Footer: React.FC = () => {
           </p>
           <div className="flex gap-4">
             {/* Social Icons */}
-            <a href="https://twitter.com/gfafilm" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#C9A84C] hover:border-[#C9A84C] hover:text-white transition-all cursor-pointer font-bold text-xs" aria-label="Twitter">X<span className="sr-only"> Twitter </span></a>
-            <a href="https://linkedin.com/company/global-film-alliance" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#C9A84C] hover:border-[#C9A84C] hover:text-white transition-all cursor-pointer font-bold text-xs" aria-label="LinkedIn">In<span className="sr-only"> LinkedIn </span></a>
-            <a href="https://instagram.com/gfafilm" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#C9A84C] hover:border-[#C9A84C] hover:text-white transition-all cursor-pointer font-bold text-xs" aria-label="Instagram">Ig<span className="sr-only"> Instagram </span></a>
+            <a href="https://www.facebook.com/hollywoodxr" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#C9A84C] hover:border-[#C9A84C] hover:text-white transition-all cursor-pointer font-bold text-xs" aria-label="Facebook">Fb<span className="sr-only"> Facebook </span></a>
+            <a href="https://www.instagram.com/jackyliugfa" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#C9A84C] hover:border-[#C9A84C] hover:text-white transition-all cursor-pointer font-bold text-xs" aria-label="Instagram - GFA">Ig<span className="sr-only"> Instagram - @jackyliugfa </span></a>
+            <a href="https://www.instagram.com/goldenlionfilm" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#C9A84C] hover:border-[#C9A84C] hover:text-white transition-all cursor-pointer font-bold text-xs" aria-label="Instagram - Golden Lion Film">Ig<span className="sr-only"> Instagram - @goldenlionfilm </span></a>
           </div>
         </div>
 

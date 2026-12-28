@@ -135,7 +135,7 @@ const Membership: React.FC = () => {
                               <h3 className="text-3xl font-bold text-gfa-inkBlack font-serif leading-tight">{tier.name}</h3>
                               <div className="text-[10px] font-bold text-gfa-gold uppercase tracking-[0.3em] mt-2">Institutional Tier Level {i + 1}</div>
                             </div>
-                            <button className="btn-primary h-12 px-8 text-xs shrink-0"> Apply for Tier </button>
+                            <a href={`mailto:office@gfafilm.org?subject=${encodeURIComponent('Membership Application — ' + (tier.name || 'GFA Membership'))}`} className="btn-primary h-12 px-8 text-xs shrink-0 inline-flex items-center justify-center"> Apply for Tier </a>
                           </div>
                           
                           <p className="text-lg text-gfa-slate leading-relaxed font-light mb-5 opacity-90">
@@ -193,7 +193,7 @@ const Membership: React.FC = () => {
               <div className="bg-gfa-warmWhite border-t border-gfa-border p-16 text-center">
                 <p className="text-[10px] text-gfa-slate font-bold uppercase tracking-[0.4em] mb-5 opacity-50"> Official GFA Membership Framework </p>
                 <div className="flex justify-center gap-4">
-                  <button className="btn-primary h-16 px-16 text-lg"> Apply for Membership </button>
+                  <a href="mailto:office@gfafilm.org?subject=Membership%20Application%20—%20Global%20Film%20Alliance" className="btn-primary h-16 px-16 text-lg inline-flex items-center justify-center"> Apply for Membership </a>
                 </div>
               </div>
             </div>

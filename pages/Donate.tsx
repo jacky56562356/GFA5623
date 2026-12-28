@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useLocale } from '../LocaleContext.tsx';
 import { Locale } from '../types.ts';
 import SEO from '../components/SEO.tsx';
@@ -22,46 +23,17 @@ const Donate: React.FC = () => {
   const [customAmount, setCustomAmount] = useState<string>('');
   const [frequency, setFrequency] = useState<'one-time' | 'monthly'>('one-time');
 
-  const [donationInitiated, setDonationInitiated] = useState(false);
-  const [isSubmitting, setIsSubmitting] = useState(false);
+  const displayAmount = amount === 'custom' ? customAmount : amount;
+  const donateMailto = `mailto:office@gfafilm.org?subject=${encodeURIComponent('Donation to Global Film Alliance')}&body=${encodeURIComponent(`Hello GFA team,
 
-  const handleDonateSubmit = async () => {
-    const finalAmount = amount === 'custom' ? customAmount : amount;
-    if (!finalAmount || isNaN(Number(finalAmount)) || Number(finalAmount) <= 0) {
-      alert('Please select or enter a valid amount.');
-      return;
-    }
+I would like to make a ${frequency === 'monthly' ? 'monthly' : 'one-time'} donation${displayAmount ? ` of $${displayAmount}` : ''} to Global Film Alliance, Inc.
 
-    setIsSubmitting(true);
-    try {
-      const response = await fetch('/api/create-donation-session', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          amount: finalAmount,
-          frequency,
-        }),
-      });
+Please send me the secure donation instructions so I can complete my gift.
 
-      const result = await response.json();
-      
-      if (!response.ok) {
-        if (result.error === "missing_stripe_key") {
-          alert('Stripe Checkout Demo Mode: Success! (Add STRIPE_SECRET_KEY to environment variables to test real payments)');
-          setDonationInitiated(true);
-        } else {
-          alert("Error: " + (result.message || "Failed to initialize payment."));
-        }
-      } else if (result.url) {
-        window.location.href = result.url;
-      }
-    } catch (e) {
-      console.error(e);
-      alert("Network error, please try again.");
-    } finally {
-      setIsSubmitting(false);
-    }
-  };
+Name:
+Phone (optional):
+
+Thank you.`)}`;
 
   const amounts = [
     {
@@ -249,32 +221,33 @@ const Donate: React.FC = () => {
             </div>
 
             {}
-            {donationInitiated ? (
-              <div className="bg-green-50 border border-green-200 text-green-800 p-6 rounded-2xl text-center">
-                <h3 className="text-xl font-bold font-serif mb-2">Thank you for your generosity!</h3>
-                <p className="text-sm mb-4">Our online payment gateway is currently undergoing an upgrade. Please send your tax-deductible donation via Check or Wire Transfer using the instructions below.</p>
-                <a href="#ways-to-give" onClick={(e) => {
-                  e.preventDefault();
-                  document.getElementById('ways-to-give')?.scrollIntoView({ behavior: 'smooth' });
-                }} className="inline-block bg-[#0D1B2A] text-white px-6 py-2 rounded-full text-sm font-bold tracking-wider hover:bg-[#1a2d42] transition-colors">
-                  View Payment Instructions
-                </a>
-              </div>
-            ) : (
-              <button 
-                onClick={handleDonateSubmit}
-                disabled={isSubmitting}
-                className={`w-full bg-[#C9A043] ${isSubmitting ? 'opacity-70 cursor-not-allowed' : 'hover:bg-[#b58f3c] hover:-translate-y-1 hover:shadow-xl'} text-white py-3 rounded-2xl font-bold text-lg md:text-xl transform transition-all shadow-lg flex flex-col items-center justify-center group`}
-              >
-                <span className="uppercase tracking-widest mb-1">
-                  {isSubmitting ? 'Processing Stripe Gateway...' : `Donate Now · Secure Payment`}
-                  {!isSubmitting && (amount !== 'custom' ? ` ($${amount})` : customAmount ? ` ($${customAmount})` : '')}
-                </span>
-              </button>
-            )}
-            
+            <a
+              href={donateMailto}
+              className="w-full bg-[#C9A043] hover:bg-[#b58f3c] hover:-translate-y-1 hover:shadow-xl text-white py-3 rounded-2xl font-bold text-lg md:text-xl transform transition-all shadow-lg flex flex-col items-center justify-center group"
+            >
+              <span className="uppercase tracking-widest mb-1">
+                {`Donate Now`}
+                {displayAmount ? ` ($${displayAmount})` : ''}
+              </span>
+              <span className="text-xs font-medium normal-case tracking-normal text-white/85">
+                {"Email us at office@gfafilm.org — we reply with secure donation instructions"}
+              </span>
+            </a>
+            <p className="text-center text-sm text-gray-500 mt-3 leading-relaxed">
+              {"Every donation is arranged personally by our team. Write to "}
+              <a href="mailto:office@gfafilm.org" className="text-[#C9A043] font-bold hover:underline">office@gfafilm.org</a>
+              {" and we will send you the secure payment instructions for check, bank transfer, or card, and issue your tax receipt. You can also follow the "}
+              <a href="#ways-to-give" onClick={(e) => {
+                e.preventDefault();
+                document.getElementById('ways-to-give')?.scrollIntoView({ behavior: 'smooth' });
+              }} className="text-[#C9A043] font-bold hover:underline">
+                Ways to Give
+              </a>
+              {" below."}
+            </p>
+
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-3 text-xs text-gray-500 font-medium">
-               <div className="flex items-center gap-1.5"><Lock className="w-4 h-4 text-[#C9A043]"/> {"Secure & Encrypted"}</div>
+               <div className="flex items-center gap-1.5"><Mail className="w-4 h-4 text-[#C9A043]"/> {"Personal assistance from our team"}</div>
                <div className="flex items-center gap-1.5"><Check className="w-4 h-4 text-[#C9A043]"/> {"You'll receive a tax receipt"}</div>
             </div>
           </div>
@@ -294,14 +267,15 @@ const Donate: React.FC = () => {
                  <CreditCard className="w-7 h-7" />
                </div>
                <h3 className="text-xl font-bold text-[#0D1B2A] mb-4">
-                 {"Online"}
+                 {"By Email"}
                </h3>
                <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                 {"Accepts: Visa / Mastercard / American Express / Discover"}
+                 {"To make a donation, write to us at "}
+                 <a href="mailto:office@gfafilm.org" className="text-[#C9A043] font-bold hover:underline">office@gfafilm.org</a>
+                 {" with your intended amount."}
                </p>
-               <p className="text-gray-600 text-sm leading-relaxed mb-4"> PayPal / Venmo / Zelle </p>
                <p className="text-gray-600 text-sm leading-relaxed">
-                 {"Secure encrypted payment, instant processing. Receipt within 24 hours."}
+                 {"Our team will reply with secure payment instructions (card, check, or bank transfer) and issue your tax-deductible receipt."}
                </p>
             </div>
 
@@ -358,80 +332,21 @@ const Donate: React.FC = () => {
       </section>
 
       {}
-      <section className="py-5 md:py-28 bg-[#0D1B2A] text-white">
-        <div className="container-gfa max-w-6xl mx-auto px-4">
-          <div className="text-center mb-4">
-            <h2 className="text-3xl md:text-5xl font-bold font-serif mb-4">
-              {"Corporate Partnership"}
-            </h2>
-            <p className="text-gray-400 text-lg">
-              {"Connect your brand with the next generation of Hollywood talent."}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-center mb-4">
-            {}
-            <div className="border border-white/10 rounded-3xl p-8 bg-white/5 hover:border-[#C9A043]/50 hover:-translate-y-2 transition-all duration-300">
-              <div className="bg-white/10 text-white font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full inline-block mb-3"> Community Partner </div>
-              <div className="text-4xl font-serif font-bold text-[#C9A043] mb-4 border-b border-white/10 pb-3">$1,000+</div>
-              <ul className="space-y-4 mb-5 text-sm text-gray-300 font-light">
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Website acknowledgment"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Social media shoutout (1x)"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Annual report listing"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Digital certificate"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Priority event invites"}</li>
-              </ul>
-              <button className="w-full border border-white hover:bg-white hover:text-[#0D1B2A] py-3 rounded-full font-bold text-sm tracking-wide transition-colors">
-                {"Become Community Partner"}
-              </button>
-            </div>
-
-            {}
-            <div className="border-2 border-gray-400 rounded-3xl p-10 bg-white/10 transform md:scale-105 hover:border-gray-300 hover:-translate-y-2 transition-all duration-300 relative z-10 shadow-2xl">
-              <div className="bg-gradient-to-r from-gray-300 to-gray-500 text-[#0D1B2A] font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full inline-block mb-3"> Silver Partner </div>
-              <div className="text-5xl font-serif font-bold text-white mb-4 border-b border-white/20 pb-3">$5,000+</div>
-              <ul className="space-y-4 mb-5 text-sm text-gray-200 font-light">
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Logo on website"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Event brand integration"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Golden Feather Awards VIP seats (2)"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Social media shoutouts (3x)"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Annual report listing"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Digital certificate"}</li>
-              </ul>
-              <button className="w-full bg-gray-300 hover:bg-white text-[#0D1B2A] py-4 rounded-full font-bold text-sm tracking-wide transition-colors shadow-lg">
-                {"Become Silver Partner"}
-              </button>
-            </div>
-
-            {}
-            <div className="border border-[#C9A043]/50 rounded-3xl p-8 bg-[#C9A043]/5 hover:border-[#C9A043] hover:-translate-y-2 transition-all duration-300">
-              <div className="bg-[#C9A043] text-[#0D1B2A] font-bold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full inline-block mb-3"> Gold Partner </div>
-              <div className="text-4xl font-serif font-bold text-[#C9A043] mb-4 border-b border-[#C9A043]/20 pb-3">$10,000+</div>
-              <ul className="space-y-4 mb-5 text-sm text-gray-300 font-light">
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Premium logo placement"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"All events brand integration"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Golden Feather Awards VIP seats (4)"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Grand finale brand exposure"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Dedicated social feature"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Annual report cover acknowledgment"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Joint press release"}</li>
-                <li className="flex gap-3"><Check className="w-5 h-5 text-[#C9A043] shrink-0"/> {"Exclusive content collabs"}</li>
-              </ul>
-              <button className="w-full bg-[#C9A043] hover:bg-[#b08e3d] text-[#0D1B2A] py-3 rounded-full font-bold text-sm tracking-wide transition-colors">
-                {"Become Gold Partner"}
-              </button>
-            </div>
-          </div>
-
-          <div className="text-center text-gray-400 font-light text-sm bg-white/5 py-4 rounded-xl border border-white/10 max-w-2xl mx-auto">
-             {"For custom partnership packages, please contact:"} <br className="md:hidden" />
-             <a href="mailto:office@gfafilm.org" className="text-[#C9A043] font-bold mx-2"> office@gfafilm.org </a> | 
-             <span className="text-white ml-2">626-677-8017</span>
-          </div>
+      <section className="py-5 bg-[#0D1B2A] text-white">
+        <div className="container-gfa max-w-4xl mx-auto px-4 text-center">
+          <h2 className="text-2xl md:text-3xl font-bold font-serif mb-3">
+            {"Corporate Partnership"}
+          </h2>
+          <p className="text-gray-300 font-light leading-relaxed max-w-2xl mx-auto mb-4">
+            {"GFA welcomes corporate sponsors and partners whose support directly funds youth film education and emerging filmmakers. Sponsorship opportunities and recognition are arranged individually — please see our "}
+            <Link to="/get-involved" className="text-[#C9A043] font-bold hover:underline">Get Involved</Link>
+            {" page, or contact us at "}
+            <a href="mailto:office@gfafilm.org" className="text-[#C9A043] font-bold hover:underline">office@gfafilm.org</a>
+            {"."}
+          </p>
         </div>
       </section>
 
-      {}
       <section className="py-5 bg-[#F5F2EE]">
         <div className="container-gfa max-w-4xl mx-auto px-4">
           <div className="bg-white border-2 border-gray-200 rounded-3xl p-8 md:p-12 text-center shadow-sm">
@@ -531,7 +446,7 @@ const Donate: React.FC = () => {
              <span className="hidden sm:inline">•</span>
              <span>EIN: 33-4817276</span>
              <span className="hidden sm:inline">•</span>
-             <span> Secure Payment </span>
+             <span> 501(c)(3) Nonprofit </span>
           </div>
         </div>
       </section>

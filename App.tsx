@@ -29,7 +29,6 @@ const MentorshipApplication = React.lazy(() => import('./pages/MentorshipApplica
 const Mentors = React.lazy(() => import('./pages/Mentors'));
 const BecomeMentorApplication = React.lazy(() => import('./pages/BecomeMentorApplication'));
 const AdminDashboard = React.lazy(() => import('./pages/AdminDashboard'));
-const Certification = React.lazy(() => import('./pages/Certification'));
 const Membership = React.lazy(() => import('./pages/Membership'));
 const Safeguarding = React.lazy(() => import('./pages/Safeguarding'));
 
@@ -66,7 +65,6 @@ function App() {
             <Route path="/become-mentor" element={<BecomeMentorApplication />} />
             <Route path="/mentors" element={<Mentors />} />
             <Route path="/admin" element={<AdminDashboard />} />
-            <Route path="/certification" element={<Certification />} />
             <Route path="/membership" element={<Membership />} />
             <Route path="/safeguarding" element={<Safeguarding />} />
             
