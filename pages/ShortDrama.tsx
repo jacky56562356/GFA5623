@@ -195,11 +195,13 @@ export default function ShortDrama() {
 
       {/* Entry Form */}
       <form
-        action="https://formsubmit.co/office@gfafilm.org"
+        action="https://api.web3forms.com/submit"
         method="POST"
         className="container-gfa max-w-5xl mx-auto px-6 py-6" id="registration-form">
 
-         <input type="hidden" name="_subject" value="Short Drama Showcase — New Entry Submission" />
+         <input type="hidden" name="access_key" value="a7e6e67d-0acc-4b30-a2d1-eeff36c88c29" />
+         <input type="hidden" name="subject" value="Short Drama Showcase — New Entry Submission" />
+         <input type="hidden" name="redirect" value="https://gfaalliance.org/contact-thank-you" />
 
          <div className="mb-4 mt-4 text-center">
             <h2 className="text-2xl md:text-3xl font-serif text-[#C9A84C] font-bold mb-2">{'Submit Your Entry'}</h2>

@@ -96,15 +96,15 @@ const YouthPrograms: React.FC = () => {
         }
       } catch (e) { /* analytics must never block a successful registration */ }
 
-      // Email notification to GFA (same formsubmit channel as the Contact page).
+      // Email notification to GFA (same Web3Forms channel as the Contact page).
       // Notification only: any failure here must never affect the registration itself.
       try {
-        await fetch('https://formsubmit.co/ajax/office@gfafilm.org', {
+        await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify({
-            _subject: `New Youth Program Registration - ${payload.childName}`,
-            _template: 'table',
+            access_key: 'a7e6e67d-0acc-4b30-a2d1-eeff36c88c29',
+            subject: `New Youth Program Registration - ${payload.childName}`,
             parentName: payload.parentName,
             email: payload.email,
             phone: payload.phone,

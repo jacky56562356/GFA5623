@@ -90,10 +90,11 @@ const Contact: React.FC = () => {
               {(form.header || "Contact Form: {type}").replace('{type}', types.find(it => it.id === formType)?.label || '')}
             </h3>
             
-            <form action="https://formsubmit.co/office@gfafilm.org" method="POST" className="space-y-5 relative z-10">
-              {/* Optional: Add hidden fields for formsubmit.co configuration */}
-              <input type="hidden" name="_subject" value="New Contact Form Request from GFA Website!" />
-              <input type="hidden" name="_next" value="https://gfaalliance.org/contact-thank-you" />
+            <form action="https://api.web3forms.com/submit" method="POST" className="space-y-5 relative z-10">
+              {/* Web3Forms configuration */}
+              <input type="hidden" name="access_key" value="a7e6e67d-0acc-4b30-a2d1-eeff36c88c29" />
+              <input type="hidden" name="subject" value="New Contact Form Request from GFA Website!" />
+              <input type="hidden" name="redirect" value="https://gfaalliance.org/contact-thank-you" />
               <input type="hidden" name="FormType" value={formType} />
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -103,7 +104,7 @@ const Contact: React.FC = () => {
                 </div>
                 <div className="space-y-4">
                   <label className="text-[10px] text-gfa-slate uppercase font-bold tracking-[0.3em] opacity-60">{form.email || "Email"}</label>
-                  <input required type="email" name="_replyto" className="w-full h-16 px-6 bg-gfa-warmWhite border border-gfa-border rounded-2xl text-base font-serif italic focus:border-gfa-gold focus:ring-4 focus:ring-gfa-gold/5 transition-all outline-none" />
+                  <input required type="email" name="email" className="w-full h-16 px-6 bg-gfa-warmWhite border border-gfa-border rounded-2xl text-base font-serif italic focus:border-gfa-gold focus:ring-4 focus:ring-gfa-gold/5 transition-all outline-none" />
                 </div>
               </div>
 
